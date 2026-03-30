@@ -1,0 +1,441 @@
+<html>
+    <head><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+        <title>HK Photo Studio</title>
+        <style>
+           body
+           {
+                margin: 0;
+                padding: 0;
+                align-items: center;
+                
+                color: #f5f5f5;
+                background-color: #0b0b0b;
+                line-height: 1.6;
+                scroll-behavior: smooth;
+                font-family: 'Poppins', sans-serif;
+           }
+           html
+           {
+            scroll-behavior: smooth;
+           }
+           .main
+           {
+                display: grid;
+                margin: auto;
+                grid-template-columns: repeat(3,1fr);
+                grid-gap: 0px;
+                width: 1400;
+                margin-left: 100px;
+                height: 1540;
+           }
+
+           .header
+           {
+            margin-bottom: -45px;
+            display: flex;
+            font-size: 30px;
+            font-family: 'Poppins' , sans-serif ;
+            color: #ffde70;
+            text-shadow: 0 0 10px #d4af37;
+           }
+
+           .header_image
+           {
+            margin-top: 5%;
+            height: 175px;
+            width: 700px;
+            margin: auto;
+            box-shadow: 0 0 15px 5px rgb(192, 192, 192, 0.8);
+           }
+           hr
+           {
+            margin-top: 75px;
+            width: 0.5px white;
+            margin-bottom: -30px;
+           }
+            .card
+            {
+                height: 420px;
+                width: 380px;
+                background: #1a1a1a;
+                box-shadow:
+                0 0 8px rgba(255,255,200,0.5), 
+                0 0 16px rgba(255,215,0,0.65),
+                0 0 24px rgba(218,165,32,0.55);
+                transition: 0.3s;
+                padding: 10px;
+                text-align: center;
+                align-items: center;
+                border-radius: 10px;
+            }
+
+            .card:hover
+            {
+                transform: scale(1.05);
+            }
+
+            img
+            {
+                height: 355px;
+                width: 380px;
+                border-radius: 10px;
+            }
+            .contact
+            {
+                margin-left: 70px;
+            }
+            .section
+            {
+                background-color: #0b0b0b;
+                align-items: center;
+            }
+            
+            /* Navbar */
+        nav {
+            margin-top: 25px;
+            border: 1px solid white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 8px 40px;
+            background: #000;
+            color: #fff;
+            margin-bottom: -40px;
+            margin-left: -1px;
+            margin-right: -1px;
+            position: relative;
+        }
+        nav a::after
+        {
+            content: "";
+            position: absolute;
+        }
+
+        .logo {
+            color: white;
+            font-size: 30px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        .logo:hover
+        {
+            color: gold;
+            transform: scale(1.1);
+        }
+        .nav-links
+        {
+            display: flex;
+        }
+
+        .nav-links a {
+            color: #fff;
+            margin-left: 20px;
+            text-decoration: none;
+        }
+        .nav-links a:hover
+        {
+            color: gold;
+        }
+
+
+        /* Content container */
+        .container {
+            max-width: 920px;
+            text-align: left;
+            padding: 50px 50px;
+            
+        }
+
+        section {
+            margin-bottom: 40px;
+            
+        }
+        .h
+        {
+            margin-top: -1px;
+            margin-bottom: 40px;
+            width: 1500;
+        }
+        
+        h1{
+            margin-bottom: 10px;
+        }
+        .s{
+            margin-bottom: 10px;
+            transition: 0.3s;
+        }
+        .s:hover{
+            transform: scale(1.03);
+            color: gold;
+            overflow: hidden;
+        }
+        h3{
+            transition: 0.3s;
+        }
+        h3:hover{
+            transform: scale(1.1);
+            color: gold;
+        }
+        h2
+        {
+            margin-top: 8px;
+            margin-bottom: 10px;
+            font-size: 30px;
+            transition: 0.3s;
+        }
+        h2:hover{
+            transform: scale(1.1);
+            color: gold;
+
+        }
+        input{
+            width: 100%;
+        }
+        
+        .trans
+        {
+            margin: auto;
+            width: 82%;
+            border-radius: 15px;
+            padding-top: 50px;
+            padding-bottom:0.5px;
+            padding-left:30px ;
+            padding-right: -200px;
+            background-color: rgba(201, 215, 229, 0.169);
+        }
+       .typing {
+    display: inline-block;
+    overflow: hidden;
+    white-space: nowrap;
+    border-right: 2px solid black;
+    font-size: 50px;
+    animation: typing 2s steps(60, end) forwards,
+               blink 0.1s infinite;
+    margin-bottom: 15px;
+    margin-top: 15px;
+}
+.note
+{
+    text-align: center;
+    font-size: 25px;
+    margin-top: -20px;
+}
+.contact
+{
+    display: flex;
+    flex-direction: column;
+    width: 25vw;   
+    justify-content: center;
+    align-content: center;
+    margin-left: 715px;
+    padding-bottom: 10px;
+    border: 1px solid whitesmoke;
+    border-radius: 20px;
+}
+
+form{
+    margin: auto;
+}
+
+.contact p{
+    text-align: center;
+}
+
+.contact h2{
+    text-align: center;
+}
+
+.contact h3{
+    text-align: center;
+}
+
+.photo
+{
+    font-weight: bold;
+    font-size: 50px;
+    margin-left: 570px;
+    margin-top: -20px;
+    transition: 0.3s;
+}
+li
+{
+    font-size: 20px;
+}
+.photo:hover
+{
+    transform: scale(1.06);
+    color: rgb(249, 212, 3);
+    text-shadow: 6px 6px 10px rgb(0, 0, 0);
+    overflow: hidden;
+}
+
+/* Typing */
+@keyframes typing {
+    from { width: 0 }
+    to { width: 1700 }
+}
+
+/* Cursor */
+@keyframes blink {
+    50% { border-color: transparent }
+}
+        </style>
+    </head>
+    <body>
+            <section id="home"></section>
+        <div class="header">
+            <img src="header.jpg" alt=HK class="header_image">
+        </div>
+        <hr>
+        <nav>
+            <div class="logo">HK Photography</div>
+            <div class="nav-links">
+            <a href="#home"> Home </a>
+            <a href="#about"> About </a>
+            <a href="#services"> Services </a>
+            <a href="#gallery"> Gallery </a>
+            <a href="#contact"> Contact </a>
+            </div>
+        </nav>
+        <!-- CONTENT -->
+<div class="container">
+    <!-- HOME -->
+
+        
+        <p class="typing"><b>Capturing your beautiful moments with perfection and creativity.</b></p>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <h2 class="s">About Us</h2>
+        <ul>
+            <li>Professional photography studio.</li>
+            <li>Specialized in wedding and event photography.</li>
+            <li>High-quality and creative work.</li>
+            <li>Customer satisfaction is our priority.</li>
+            <li><b>Experience:</b> 3+ years in photography.</li>
+        </ul>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services">
+    <h2 class="s">Our Services</h2>
+    <ul>
+    <li><p><b>Birthday Photography:</b> Capturing joyful and memorable birthday moments.</p></li>
+
+    <li><p><b>Wedding Photography:</b> Covering every special and emotional moment of your big day.</p></li>
+
+    <li><p><b>Engagement Photography:</b> Creative shoots that reflect your love and bond.</p></li>
+
+    <li><p><b>Naming Ceremony:</b> Preserving precious moments of your baby’s special day.</p></li>
+
+    <li><p><b>Baby Shower Photography:</b> Capturing happiness and celebrations beautifully.</p></li>
+
+    <li><p><b>College Events:</b> Professional coverage of college functions and fests.</p></li>
+
+    <li><p><b>Outdoor Natural Shoots:</b> Creative photography in natural locations.</p></li>
+
+    <li><p><b>Portfolio Photography:</b> Professional shoots for personal and model portfolios.</p></li>
+
+    <li><p><b>Product Photo Shoot:</b> High-quality images for products and branding.</p></li>
+</ul>
+</section>
+        
+
+</div>
+
+
+    <section id="gallery">
+        <div class="trans">
+        <h1 class="photo"> PHOTO GALLERY </h1>
+        <hr class="h">
+        <div class="main">
+            <div class="card">
+                <h2>Birthday</h2>
+                <a href="bithday.html">
+                    <img src="birthday.jpg" alt="Birthday Image">
+                </a>
+            </div>
+            <div class="card">
+                <h2>Marriage</h2>
+                <a href="marriage.html">
+                    <img src="marriage.jpg" alt="Marriage Image">
+                </a>
+                
+            </div>
+            <div class="card">
+                <h2>Engagement</h2>
+                <a href="engage.html">
+                    <img src="engage.jpg" alt="Engagement Image">
+                </a>
+                
+            </div>
+            <div class="card">
+                <h2>Naming Ceremony</h2>
+                <a href="naming.html">
+                    <img src="naming.jpg" alt="Naming Ceremony Image">
+                </a>
+                
+            </div>
+            <div class="card">
+                <h2>Baby Shower</h2>
+                <a href="baby.html">
+                    <img src="baby.jpg" alt="Baby Shower Image">
+                </a>
+                
+            </div>
+            <div class="card">
+                <h2>College Events</h2>
+               
+                <a href="collegeevent.html">
+                    <img src="collegeevent.jpg" alt="College Event Image">
+                </a>
+                
+            </div>
+            <div class="card">
+                <h2>Outdoor Photoshoot</h2>
+                <a href="outdoor.html">
+                    <img src="outdoor.jpg" alt="Outdoor (Natural) Image">
+                </a>
+            </div>
+            <div class="card">
+                <h2>Product Photoshoot</h2>
+                <a href="product.html">
+                    <img src="product.jpg" alt="Product Image">
+                </a>
+            </div>
+            <div class="card">
+                <h2>Wildlife Photoshoot</h2>
+                <a href="wild.html">
+                    <img src="wild.jpg" alt="Wlidlife Image">
+                </a>
+            </div>
+        </div>
+            <p class="note">Click On the Images to Explore More Moments....! </p>
+
+        </div>
+    </section>
+        <!-- CONTACT SECTION -->
+    <section id="contact">
+    <div class="contact">
+    <h2 class="s">Contact Us</h2>
+
+    <p>Phone: 9876543210</p>
+    <p>Email: hkphotography@gmail.com</p>
+    <p>Address: HK Photo Studio, Shanti Chowk, Solapur-06</p>
+
+    <h3>Send Message</h3>
+
+    <form>
+        <input type="text" placeholder="Name"><br><br>
+
+        <input type="email" placeholder="Email"><br><br>
+
+        <textarea rows="4" placeholder="Message"></textarea><br><br>
+
+        <button type="submit">Send</button>
+    </form>
+    </div>
+    </section>
+    </body>
+</html>

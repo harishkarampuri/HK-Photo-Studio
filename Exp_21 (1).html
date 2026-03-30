@@ -1,0 +1,150 @@
+<html>
+    <head>
+        <title>Experiment 21</title>
+        <style>
+            body 
+            {
+            
+                background-image: linear-gradient(to top, rgb(255, 242, 170) 0%, rgb(250, 226, 92) 100%);
+                background-repeat: no-repeat;
+                background-size: cover;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                font-size: 20PX;
+                font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            }
+            .main 
+            {
+                border: 1px solid;
+                width: 25%;
+                height: 68%;
+                backdrop-filter: blur(10px);
+                background-color: rgb(251, 244, 180);
+                border-radius: 10px;
+                padding: 10px;
+                margin: 10px;
+                box-shadow: 5px 5px 10px 10px rgb(255, 213, 28);
+            }
+            input,textarea,select 
+            {
+                width: 100%;
+                padding: 10px;
+                border: none;
+                outline: none;
+                border-bottom: 1px solid gray;
+                background: transparent;
+                margin-bottom: 15px;
+                transition: all 0.3s ease;
+            }
+            h2 
+            {
+                font-size: 30px;
+                text-align: center;
+                margin-bottom: 25px;
+                transition: all ease-out  0.3s;
+            }
+
+            h2:hover
+            {
+                transform: scale(1.1);
+                text-shadow: 6px 6px 10px rgb(251, 247, 0);
+            }
+
+            textarea
+            {
+                resize: none;
+                height: 60px;
+            }
+           
+            .course
+            {
+                display: flex;
+                flex-direction: row;
+                gap: 5px;
+                margin-top: 15px; 
+            }
+            .botton 
+            {
+                display: flex;
+                justify-content: space-between;
+                
+            }
+            button 
+            {
+                margin: auto;
+                width: 35%;
+                padding: 10px;
+                margin-top: 5px;
+                border-radius: 10px;
+                background-color: black;
+                color: white;
+                cursor: pointer;
+                box-shadow: 6px 3px 6px rgb(213, 213, 213);
+            }
+            ::placeholder 
+            {
+                color: black;
+            }
+            label 
+            {
+                margin-left: 10px;
+                margin-right: 10px;
+            }
+        </style>
+    </head>
+    <body>
+
+        <div class="main">
+            <h2>Student Registration</h2>
+            <form onsubmit="showmsg()">
+            <input type="text" placeholder="Enter your full name"requried>
+            <input type="tel" placeholder="Enter your mobile number"requried>
+            <input type="email" placeholder="Enter your email"requried>
+            <input type="date"requried>
+
+            <div class="course"requried>
+             <label> Gender</label> : 
+             <label><input type="radio" name="gender"></label> Male  
+             <label><input type="radio" name="gender"></label> Female
+            </div> 
+            <select>
+                <option>Select Blood Group</option>
+                <option>A+</option>
+                <option>A-</option>
+                <option>B+</option>
+                <option>B-</option>
+                <option>O+</option>
+                <option>O-</option>
+            </select>
+            <select>
+                <option>Select Department</option>
+                <option>Computer Technology(CM)</option>
+                <option>Information Technology(IF)</option>
+                <option>Mechanical Engineering(ME)</option>
+                <option>Civil Engineering(CE)</option>
+                <option>Electrical Engineering(EE)</option>
+                <option>Electronics & Telecommunication Engineering(EJ)</option>
+            </select>
+
+            <div class="course">
+            <label>Course </label>:
+            <label><input type="checkbox"></label>C 
+            <label><input type="checkbox"></label>C++ 
+            <label><input type="checkbox"></label>Java 
+            <label><input type="checkbox"></label>HTML</div> 
+            <textarea placeholder="Address"></textarea>
+            <div class="botton">
+                <button type="reset">Reset</button>
+                <button type="submit">Submit</button>
+            </div>
+            </form>
+        </div>
+        <script>
+            function showmsg()
+            {
+                alert('Registration Successfull');
+            }
+        </script>
+    </body>
+</html>

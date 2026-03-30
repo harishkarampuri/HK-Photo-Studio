@@ -1,0 +1,80 @@
+<html>
+    <head>
+        <title>Birhday Webpage</title>
+        <style>
+            body
+            {
+                text-align: center;
+                color: whitesmoke;
+                background-image: linear-gradient(to top, rgb(39, 39, 39), black 100%);
+
+            }
+            h1
+            {
+                margin-top: 20px;
+                color: rgb(255, 255, 255);
+                transition: 0.3s;
+            }
+            h1:hover
+            {
+                transform: scale(1.1);
+                text-shadow: 6px 6px 10px rgb(251, 247, 0);
+            }
+            .i
+            {
+                background-color: rgb(87, 87, 87);
+                display: grid;
+                grid-template-columns: repeat(2,1fr);
+                grid-gap: 0px;
+                height: 860px;
+                width: 830px;
+                margin: auto;
+                padding: 10px;
+                border-radius: 10px;
+                overflow: hidden;
+                padding-top: 50px;
+                box-shadow: 0 0 15px 5px rgb(255, 243, 177);
+            }
+            hr
+            {
+                margin-bottom: 40px;
+            }
+            .image
+            {
+                margin: 15px;
+                margin: auto;
+                border-radius: 10px;
+                height: 350px;
+                width: 300px;
+                transition: 0.3s;
+                box-shadow: 0 0 15px 5px rgba(253, 246, 246, 0.8);
+            }
+            .image:hover
+            {
+                transform: scale(1.1);
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Bithday Photo Gallery</h1>
+        <hr>
+        <div class="i">
+            <div>
+            <img src="b1.jpg" class="image">
+            <h2>Birthday Bliss</h2>
+            </div>
+            <div>
+            <img src="b2.jpg" class="image">
+            <h2>Special Day Moments</h2>
+            </div>
+            <div>
+            <img src="b3.jpg" class="image">
+            <h2>Party Wibes</h2>
+            </div>
+            <div>
+            <img src="b4.jpg" class="image">
+            <h2>Birthday Highlights</h2>
+            </div>
+        </div>
+    </body>
+</html>
